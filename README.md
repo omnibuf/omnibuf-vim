@@ -1,6 +1,6 @@
 # omnibuf-vim
 
-[![OmniBuf Spec: v1 DRAFT-1](https://img.shields.io/badge/OmniBuf%20Spec-v1%20DRAFT--1-FF4F18)](https://omnibuf.com/spec)
+[![OmniBuf Spec: v1](https://img.shields.io/badge/OmniBuf%20Spec-v1-FF4F18)](https://omnibuf.com/spec)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE)
 [![Website](https://img.shields.io/badge/website-omnibuf.com-111111?style=flat&labelColor=111111&color=D4FF33)](https://omnibuf.com/tooling/editors)
 
@@ -16,19 +16,27 @@ brew install omnibuf/tap/omnibuf
 
 Install the plugin with your package manager or native packages:
 
+`lazy.nvim`:
+
 ```lua
--- lazy.nvim
 { "omnibuf/omnibuf-vim" }
 ```
 
+`vim-plug`:
+
 ```vim
-" vim-plug
 Plug 'omnibuf/omnibuf-vim'
 ```
 
+Vim native packages:
+
 ```bash
-# Vim / Neovim native packages
 git clone https://github.com/omnibuf/omnibuf-vim.git ~/.vim/pack/plugins/start/omnibuf-vim
+```
+
+Neovim native packages:
+
+```bash
 git clone https://github.com/omnibuf/omnibuf-vim.git ~/.local/share/nvim/site/pack/plugins/start/omnibuf-vim
 ```
 
